@@ -2,7 +2,7 @@
 #include "DHT.h"
 
 // DHT22 sensor configuration
-#define DHTPIN 16
+#define DHTPIN 15
 #define DHTTYPE DHT22
 
 // Initialize DHT22 sensor
